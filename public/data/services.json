@@ -1,0 +1,561 @@
+[
+	{
+		"profession": "Professor",
+		"services": [
+			"Aulas presenciais",
+			"Aulas online",
+			"Reforço escolar",
+			"Preparação para exames",
+			"Tradução e revisão de textos"
+		]
+	},
+	{
+		"profession": "Médico",
+		"services": [
+			"Consultas médicas",
+			"Prescrição de medicamentos",
+			"Acompanhamento clínico",
+			"Exames físicos",
+			"Encaminhamento para especialistas"
+		]
+	},
+	{
+		"profession": "Enfermeiro",
+		"services": [
+			"Administração de medicamentos",
+			"Curativos",
+			"Cuidados de enfermagem",
+			"Medição de sinais vitais",
+			"Acompanhamento domiciliar"
+		]
+	},
+	{
+		"profession": "Advogado",
+		"services": [
+			"Consultoria jurídica",
+			"Representação em tribunal",
+			"Elaboração de contratos",
+			"Defesa criminal",
+			"Assessoria empresarial"
+		]
+	},
+	{
+		"profession": "Engenheiro Civil",
+		"services": [
+			"Desenho de projetos de construção",
+			"Fiscalização de obras",
+			"Planeamento de estruturas",
+			"Orçamentação de materiais",
+			"Supervisão de segurança"
+		]
+	},
+	{
+		"profession": "Engenheiro Informático",
+		"services": [
+			"Desenvolvimento de software",
+			"Manutenção de sistemas",
+			"Redes de computadores",
+			"Segurança da informação",
+			"Análise de dados"
+		]
+	},
+	{
+		"profession": "Contabilista",
+		"services": [
+			"Elaboração de relatórios financeiros",
+			"Gestão de contas",
+			"Declaração de impostos",
+			"Assessoria fiscal",
+			"Auditoria"
+		]
+	},
+	{
+		"profession": "Arquitecto",
+		"services": [
+			"Criação de projetos arquitetônicos",
+			"Modelagem 3D",
+			"Design de interiores",
+			"Supervisão de obras",
+			"Consultoria técnica"
+		]
+	},
+	{
+		"profession": "Polícia",
+		"services": [
+			"Patrulhamento",
+			"Prevenção criminal",
+			"Investigação",
+			"Atendimento a ocorrências",
+			"Segurança de eventos"
+		]
+	},
+	{
+		"profession": "Militar",
+		"services": [
+			"Defesa territorial",
+			"Operações de segurança",
+			"Treiprofessionnto militar",
+			"Resgate e salvamento",
+			"Missões de paz"
+		]
+	},
+	{
+		"profession": "Juiz",
+		"services": [
+			"Julgamento de processos",
+			"Audiências judiciais",
+			"Decisões legais",
+			"Aplicação da lei",
+			"Mediação de conflitos"
+		]
+	},
+	{
+		"profession": "Procurador",
+		"services": [
+			"Investigação criminal",
+			"Representação do estado",
+			"Promoção da justiça",
+			"Participação em audiências",
+			"Denúncia de crimes"
+		]
+	},
+	{
+		"profession": "Farmacêutico",
+		"services": [
+			"Dispensação de medicamentos",
+			"Aconselhamento farmacológico",
+			"Controle de estoque",
+			"Preparação de fórmulas",
+			"Educação em saúde"
+		]
+	},
+	{
+		"profession": "Psicólogo",
+		"services": [
+			"Atendimento clínico",
+			"Psicoterapia",
+			"Avaliação psicológica",
+			"Orientação vocacional",
+			"Intervenção em crises"
+		]
+	},
+	{
+		"profession": "Sociólogo",
+		"services": [
+			"Pesquisas sociais",
+			"Análise de comportamento",
+			"Consultoria comunitária",
+			"Projetos sociais",
+			"Educação e formação"
+		]
+	},
+	{
+		"profession": "Jornalista",
+		"services": [
+			"Redação de notícias",
+			"Reportagem",
+			"Entrevistas",
+			"Cobertura de eventos",
+			"Edição de conteúdos"
+		]
+	},
+	{
+		"profession": "Piloto",
+		"services": [
+			"Transporte aéreo de passageiros",
+			"Transporte de cargas",
+			"Treiprofessionnto de voo",
+			"Verificação de segurança de voo",
+			"Operação de aeronaves"
+		]
+	},
+	{
+		"profession": "Comissário de bordo",
+		"services": [
+			"Atendimento aos passageiros",
+			"Demonstrações de segurança",
+			"Serviço de bordo",
+			"Assistência em emergências",
+			"Supervisão de cabine"
+		]
+	},
+	{
+		"profession": "Gestor de Recursos Humanos",
+		"services": [
+			"Recrutamento e seleção",
+			"Gestão de pessoal",
+			"Formação profissional",
+			"Resolução de conflitos",
+			"Avaliação de desempenho"
+		]
+	},
+	{
+		"profession": "Secretário Executivo",
+		"services": [
+			"Organização de agendas",
+			"Atendimento telefônico",
+			"Elaboração de relatórios",
+			"Organização de eventos",
+			"Suporte à diretoria"
+		]
+	},
+	{
+		"profession": "Analista Financeiro",
+		"services": [
+			"Análise de investimentos",
+			"Planejamento financeiro",
+			"Estudos de viabilidade",
+			"Gestão de portfólio",
+			"Relatórios econômicos"
+		]
+	},
+	{
+		"profession": "Professor Universitário",
+		"services": [
+			"Ministração de aulas",
+			"Orientação de trabalhos acadêmicos",
+			"Pesquisa científica",
+			"Participação em congressos",
+			"Avaliação de alunos"
+		]
+	},
+	{
+		"profession": "Administrador de Empresa",
+		"services": [
+			"Planejamento estratégico",
+			"Gestão operacional",
+			"Controle financeiro",
+			"Liderança de equipas",
+			"Análise de mercado"
+		]
+	},
+	{
+		"profession": "Programador",
+		"services": [
+			"Criação de aplicações web",
+			"Desenvolvimento de software",
+			"Correção de bugs",
+			"Automatização de processos",
+			"Integração de APIs"
+		]
+	},
+	{
+		"profession": "Designer Gráfico",
+		"services": [
+			"Criação de logotipos",
+			"Design de posts e flyers",
+			"Identidade visual",
+			"Design editorial",
+			"Edição de imagens"
+		]
+	},
+	{
+		"profession": "Tradutor",
+		"services": [
+			"Tradução de documentos",
+			"Tradução simultânea",
+			"Tradução juramentada",
+			"Localização de conteúdo",
+			"Revisão de textos"
+		]
+	},
+	{
+		"profession": "Economista",
+		"services": [
+			"Análise de mercado",
+			"Estudos econômicos",
+			"Consultoria financeira",
+			"Projeções econômicas",
+			"Políticas públicas"
+		]
+	},
+	{
+		"profession": "Bibliotecário",
+		"services": [
+			"Organização de acervos",
+			"Classificação de livros",
+			"Atendimento ao público",
+			"Promoção de leitura",
+			"Catalogação"
+		]
+	},
+	{
+		"profession": "Motorista Profissional",
+		"services": [
+			"Transporte executivo",
+			"Transporte escolar",
+			"Transporte interprovincial",
+			"Entregas",
+			"Serviço de táxi"
+		]
+	},
+	{
+		"profession": "Técnico de Laboratório",
+		"services": [
+			"Coleta de amostras",
+			"Análises clínicas",
+			"Manutenção de equipamentos",
+			"Controle de qualidade",
+			"Emissão de laudos"
+		]
+	},
+	{
+		"profession": "Engenheiro Electrotécnico",
+		"services": [
+			"Projetos elétricos",
+			"Instalações industriais",
+			"Manutenção de sistemas elétricos",
+			"Automação industrial",
+			"Consultoria técnica"
+		]
+	},
+	{
+		"profession": "Engenheiro de Petróleos",
+		"services": [
+			"Perfuração de poços",
+			"Análise de reservatórios",
+			"Operações de extração",
+			"Supervisão em campo",
+			"Consultoria em energia"
+		]
+	},
+	{
+		"profession": "Geólogo",
+		"services": [
+			"Mapeamento geológico",
+			"Análise de solo",
+			"Estudos ambientais",
+			"Pesquisa mineral",
+			"Consultoria em mineração"
+		]
+	},
+	{
+		"profession": "Técnico de Informática",
+		"services": [
+			"Manutenção de computadores",
+			"Instalação de software",
+			"Suporte técnico",
+			"Formatação de sistemas",
+			"Redes e internet"
+		]
+	},
+	{
+		"profession": "Agente de Saúde Comunitária",
+		"services": [
+			"Educação em saúde",
+			"Visitas domiciliares",
+			"Acompanhamento de pacientes",
+			"Campanhas de vacinação",
+			"Encaminhamento ao sistema de saúde"
+		]
+	},
+	{
+		"profession": "Agente da Polícia Fiscal",
+		"services": [
+			"Inspeção fiscal",
+			"Combate ao contrabando",
+			"Verificação de mercadorias",
+			"Atuação em fronteiras",
+			"Apreensão de produtos ilegais"
+		]
+	},
+	{
+		"profession": "Funcionário Público",
+		"services": [
+			"Atendimento ao cidadão",
+			"Gestão administrativa",
+			"Análise de processos",
+			"Execução de políticas públicas",
+			"Arquivo e documentação"
+		]
+	},
+	{
+		"profession": "Assistente Social",
+		"services": [
+			"Apoio a famílias carentes",
+			"Encaminhamento para serviços sociais",
+			"Mediação familiar",
+			"Orientação comunitária",
+			"Gestão de benefícios sociais"
+		]
+	},
+	{
+		"profession": "Gestor de Projectos",
+		"services": [
+			"Planejamento de projetos",
+			"Execução e monitoramento",
+			"Gestão de recursos",
+			"Relatórios de progresso",
+			"Avaliação de impacto"
+		]
+	},
+	{
+		"profession": "Técnico Agrícola",
+		"services": [
+			"Apoio a agricultores",
+			"Formação em técnicas agrícolas",
+			"Planeamento de colheitas",
+			"Controle de pragas",
+			"Gestão de recursos hídricos"
+		]
+	},
+	{
+		"profession": "Pedreiro",
+		"services": [
+			"Assentamento de blocos",
+			"Construção de muros",
+			"Reboco de paredes",
+			"Construção de casas",
+			"Aplicação de cerâmica"
+		]
+	},
+	{
+		"profession": "Electricista",
+		"services": [
+			"Instalações elétricas residenciais",
+			"Reparação de curtos-circuitos",
+			"Manutenção de quadros elétricos",
+			"Instalação de lâmpadas e tomadas",
+			"Ligação de contadores"
+		]
+	},
+	{
+		"profession": "Zungueiro(a)",
+		"services": [
+			"Venda de frutas",
+			"Venda de roupa",
+			"Venda de comida pronta",
+			"Venda de acessórios",
+			"Venda de produtos de beleza"
+		]
+	},
+	{
+		"profession": "Mototaxista",
+		"services": [
+			"Transporte de passageiros",
+			"Entrega de encomendas",
+			"Transporte para escolas",
+			"Serviço de emergência local"
+		]
+	},
+	{
+		"profession": "Cabeleireiro(a)",
+		"services": [
+			"Tranças",
+			"Penteados de festa",
+			"Aplicação de extensões",
+			"Alisamento de cabelo",
+			"Tratamento capilar"
+		]
+	},
+	{
+		"profession": "Barbeiro",
+		"services": [
+			"Corte de cabelo",
+			"Barbear",
+			"Desenhos e riscos",
+			"Tratamento capilar masculino",
+			"Hidratação e cuidados com barba"
+		]
+	},
+	{
+		"profession": "Costureira",
+		"services": [
+			"Confeção de roupas sob medida",
+			"Ajustes de roupas",
+			"Criação de uniformes",
+			"Design de roupas tradicionais",
+			"Remendos"
+		]
+	},
+	{
+		"profession": "Doméstica",
+		"services": [
+			"Limpeza geral da casa",
+			"Lavagem de roupa",
+			"Passar a ferro",
+			"Cozinhar",
+			"Cuidar de crianças"
+		]
+	},
+	{
+		"profession": "Mecânico",
+		"services": [
+			"Manutenção de motores",
+			"Troca de óleo",
+			"Reparação de travões",
+			"Diagnóstico automóvel",
+			"Serviço de emergência"
+		]
+	},
+	{
+		"profession": "Pintor",
+		"services": [
+			"Pintura de interiores",
+			"Pintura de fachadas",
+			"Pintura decorativa",
+			"Retoques e acabamentos",
+			"Impermeabilização de paredes"
+		]
+	},
+	{
+		"profession": "Canalizador",
+		"services": [
+			"Reparação de fugas",
+			"Instalação de canalizações",
+			"Desentupimento",
+			"Manutenção hidráulica",
+			"Substituição de torneiras"
+		]
+	},
+	{
+		"profession": "Alfaiate",
+		"services": [
+			"Confeção de fatos",
+			"Ajustes personalizados",
+			"Costura tradicional",
+			"Moda africana",
+			"Criação de vestuário"
+		]
+	},
+	{
+		"profession": "Pasteleiro",
+		"services": [
+			"Fabricação de bolos",
+			"Doces e sobremesas",
+			"Encomendas para festas",
+			"Bolos personalizados",
+			"Miniaturas e salgados"
+		]
+	},
+	{
+		"profession": "Fotógrafo",
+		"services": [
+			"Sessões fotográficas",
+			"Cobertura de eventos",
+			"Fotografias de estúdio",
+			"Edição de imagens",
+			"Fotografia para documentos"
+		]
+	},
+	{
+		"profession": "DJ",
+		"services": [
+			"Animação de festas",
+			"Casamentos",
+			"Eventos corporativos",
+			"Festas infantis",
+			"Mixagens e playlists"
+		]
+	},
+	{
+		"profession": "Segurança",
+		"services": [
+			"Vigilância de eventos",
+			"Proteção pessoal",
+			"Segurança residencial",
+			"Segurança comercial",
+			"Controle de acessos"
+		]
+	}
+]

@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+	--color-primary: #2a8fb3;
+	--color-secondary: #b88d00;
+	--color-tertiary: #f0f0f0;
+	--color-fourth: #007ebd;
+	--color-primary-admin: #0172aa;
+	--color-secondary-admin: #0a87c5;
+	--color-tertiary-admin: #00486b;
+	--color-blue-admin: #185494;
+	--color-first-gray: #f2f2f2;
+	--color-second-gray: #858584;
+	--color-third-gray: #5d5d5d;
+	--color-fifth-gray: #ececec;
+	--color-sixth-gray: #d9d9d9;
+	--color-seventh-gray: #595959;
+}
+
+.primary-btn {
+	@apply bg-primary-admin text-center flex justify-center items-center text-white rounded-md hover:text-primary-admin hover:bg-transparent cursor-pointer border border-primary-admin transition-colors duration-500;
+}
+
+.secondary-btn {
+	@apply w-full bg-white text-center flex justify-center items-center hover:bg-primary-admin hover:text-white text-primary rounded-md cursor-pointer border border-secondary-admin transition-colors duration-500;
+}
+
+.secondary-btn-cancel {
+	@apply w-full bg-white hover:bg-red-500 hover:text-white text-red-500 rounded-md cursor-pointer border border-red-500 transition-colors duration-500;
+}
+
+.tertiary-btn {
+	@apply w-full bg-white text-primary rounded-md hover:text-primary hover:border-primary hover:bg-transparent cursor-pointer border border-white transition-colors duration-500;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+	@apply bg-primary-admin h-10 w-10 rounded-full flex items-center justify-center absolute z-40 top-[48%] mx-5 hover:bg-primary-admin/80 cursor-pointer;
+}
+
+.swiper-button-next-categories,
+.swiper-button-prev-categories {
+	@apply bg-white h-full w-12  rounded-md flex items-center justify-center hover:bg-white/80 cursor-pointer text-black;
+}
+
+.swiper-button-disabled {
+	@apply opacity-50 cursor-not-allowed;
+}
+
+.label-form {
+	@apply flex flex-col gap-2 w-full text-sm text-second-gray font-semibold;
+}
+
+.textarea-form {
+	@apply px-4 py-2 rounded-md bg-first-gray outline-none resize-none w-full;
+}
+
+.input-form {
+	@apply px-4 py-2 rounded-md bg-first-gray outline-none w-full;
+}
+
+.div-select {
+	@apply w-full rounded-md px-4 py-2 bg-first-gray;
+}
+
+.div-select select {
+	@apply w-full outline-none font-normal;
+}
+
+.error-focus {
+	@apply ring-red-500 ring-1;
+}
+
+.loader {
+	@apply border-2 border-t-4 border-t-transparent border-white hover:border-primary rounded-full w-6 h-6 animate-spin;
+}
